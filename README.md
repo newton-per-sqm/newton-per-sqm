@@ -21,7 +21,9 @@ My background is in nanotechnology, process integration, data analysis, and Si/S
 - Scientific Python, measurement-data automation, analysis pipelines, and reproducible research
 - Linux, containers, Git, CI/CD, and the occasional Rust experiment
 
-## Current project: MicroCubed
+## Current projects
+
+### MicroCubed
 
 [MicroCubed](https://github.com/newton-per-sqm/microcubed) computes the magnetostatic stray field of uniformly magnetised, axis-aligned cuboids and arrangements of them. It uses analytical field expressions—no spatial volume grid or micromagnetic solver required.
 
@@ -34,9 +36,19 @@ pip install microcubed
 [![Docs](https://img.shields.io/badge/docs-GitHub_Pages-0f766e?logo=readthedocs&logoColor=white)](https://newton-per-sqm.github.io/microcubed/)
 [![Source](https://img.shields.io/badge/source-GitHub-181717?logo=github&logoColor=white)](https://github.com/newton-per-sqm/microcubed)
 
+### MuMax³ XL
+
+[MuMax³ XL](https://github.com/newton-per-sqm/mumax3-xl) is my fork of MuMax³ for modelling polycrystalline magnets. I’m developing GrainXL to give each Voronoi grain its own anisotropy, tune exchange across grain boundaries, and calculate the stray field at points or on planes outside the magnet.
+
+Grain IDs are independent of material regions, so the [4,096-grain example](https://github.com/newton-per-sqm/mumax3-xl/blob/master/grainxl/examples/micromagnet.mx3) runs with the default 256 regions.
+
+[![Docs](https://img.shields.io/badge/docs-GrainXL-0f766e?logo=readthedocs&logoColor=white)](https://github.com/newton-per-sqm/mumax3-xl/blob/master/grainxl/README.md)
+[![Source](https://img.shields.io/badge/source-GitHub-181717?logo=github&logoColor=white)](https://github.com/newton-per-sqm/mumax3-xl)
+
 ## Selected work
 
 - [MicroCubed](https://github.com/newton-per-sqm/microcubed) — analytical 3D stray fields for cuboid micromagnet arrangements
+- [MuMax³ XL](https://github.com/newton-per-sqm/mumax3-xl) — micromagnetic simulations of polycrystalline magnets and their external stray fields
 - [Scientific Python project template](https://github.com/newton-per-sqm/scientific-python-template) — a tested, reproducible starting point using uv, NumPy, pytest, Ruff, and GitHub Actions
 - [matlab-waferplot](https://github.com/newton-per-sqm/matlab-waferplot) — a wafer-map class for MATLAB
 - [Public gists](https://gist.github.com/newton-per-sqm) — small configurations and reusable technical notes

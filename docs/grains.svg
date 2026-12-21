@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 352">
+  <title>Voronoi grains with local anisotropy axes</title>
+  <rect x="26" y="26" width="448" height="320" fill="#10272f" opacity=".14"/>
+  <g transform="translate(16 16)" stroke="#10272f" stroke-width="2" stroke-linejoin="round">
+    <polygon points="0.0,0.0 55.5,0.0 66.0,33.2 65.1,35.1 0.0,94.0" fill="#cfe88a"/>
+    <path transform="translate(16.5 44.8) rotate(42)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="55.5,0.0 127.5,0.0 126.4,51.8 122.7,53.9 66.0,33.2" fill="#81bcb2"/>
+    <path transform="translate(113.2 14.2) rotate(13)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="127.5,0.0 193.2,0.0 183.6,43.6 126.4,51.8" fill="#e78368"/>
+    <path transform="translate(141.2 14.8) rotate(105)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="193.2,0.0 273.3,0.0 267.0,57.7 194.9,63.2 183.6,43.6" fill="#cfe88a"/>
+    <path transform="translate(234.2 35.3) rotate(51)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="273.3,0.0 307.6,0.0 342.5,64.3 271.4,64.5 267.0,57.7" fill="#074b49"/>
+    <path transform="translate(303.9 42.9) rotate(31)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="307.6,0.0 388.2,0.0 364.0,64.8 349.1,68.5 342.5,64.3" fill="#81bcb2"/>
+    <path transform="translate(345.6 20.3) rotate(114)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="388.2,0.0 448.0,0.0 448.0,71.1 378.6,72.9 364.0,64.8" fill="#074b49"/>
+    <path transform="translate(407.1 43.2) rotate(176)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="0.0,104.0 0.0,94.0 65.1,35.1 75.0,123.4 73.9,124.4" fill="#81bcb2"/>
+    <path transform="translate(50.6 82.5) rotate(128)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="75.0,123.4 65.1,35.1 66.0,33.2 122.7,53.9 117.9,110.9" fill="#e78368"/>
+    <path transform="translate(89.8 78.1) rotate(38)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="117.9,110.9 122.7,53.9 126.4,51.8 183.6,43.6 194.9,63.2 193.9,115.8 189.0,123.1 156.8,132.6" fill="#cfe88a"/>
+    <path transform="translate(151.0 83.2) rotate(76)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="193.9,115.8 194.9,63.2 267.0,57.7 271.4,64.5 270.5,112.4" fill="#e78368"/>
+    <path transform="translate(238.0 84.8) rotate(97)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="270.5,112.4 271.4,64.5 342.5,64.3 349.1,68.5 331.5,110.9 304.4,130.4 286.7,130.5" fill="#cfe88a"/>
+    <path transform="translate(304.0 86.0) rotate(65)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="331.5,110.9 349.1,68.5 364.0,64.8 378.6,72.9 397.3,136.6 386.3,148.5" fill="#cfe88a"/>
+    <path transform="translate(368.5 112.7) rotate(115)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="448.0,71.1 448.0,124.4 397.3,136.6 378.6,72.9" fill="#0b6f6a"/>
+    <path transform="translate(408.6 101.0) rotate(80)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="0.0,175.5 0.0,104.0 73.9,124.4 69.7,187.0" fill="#e78368"/>
+    <path transform="translate(32.5 148.4) rotate(8)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="69.7,187.0 73.9,124.4 75.0,123.4 117.9,110.9 156.8,132.6 138.7,183.8 70.0,187.4" fill="#0b6f6a"/>
+    <path transform="translate(111.8 153.7) rotate(79)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="147.1,197.5 138.7,183.8 156.8,132.6 189.0,123.1 221.4,181.4 192.6,211.9" fill="#e78368"/>
+    <path transform="translate(178.5 177.3) rotate(81)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="221.4,181.4 189.0,123.1 193.9,115.8 270.5,112.4 286.7,130.5 258.2,187.1" fill="#e78368"/>
+    <path transform="translate(240.5 142.8) rotate(14)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="258.3,187.3 258.2,187.1 286.7,130.5 304.4,130.4 345.9,188.8 315.9,210.1" fill="#e78368"/>
+    <path transform="translate(304.2 174.9) rotate(8)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="345.9,188.8 304.4,130.4 331.5,110.9 386.3,148.5 378.3,182.1 368.2,189.1" fill="#e78368"/>
+    <path transform="translate(346.5 144.9) rotate(132)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="448.0,124.4 448.0,206.7 378.3,182.1 386.3,148.5 397.3,136.6" fill="#074b49"/>
+    <path transform="translate(423.5 163.2) rotate(121)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="0.0,249.4 0.0,175.5 69.7,187.0 70.0,187.4 67.1,242.4 51.4,254.1" fill="#cfe88a"/>
+    <path transform="translate(22.1 211.6) rotate(27)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="67.1,242.4 70.0,187.4 138.7,183.8 147.1,197.5 124.3,265.6" fill="#e78368"/>
+    <path transform="translate(115.1 216.6) rotate(176)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="127.8,270.0 124.3,265.6 147.1,197.5 192.6,211.9 197.0,248.0" fill="#cfe88a"/>
+    <path transform="translate(161.2 232.0) rotate(75)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="197.0,248.0 192.6,211.9 221.4,181.4 258.2,187.1 258.3,187.3 254.3,245.5 243.5,255.1 205.6,255.5" fill="#0b6f6a"/>
+    <path transform="translate(228.0 224.0) rotate(22)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="254.3,245.5 258.3,187.3 315.9,210.1 312.1,259.0" fill="#cfe88a"/>
+    <path transform="translate(283.3 227.8) rotate(142)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="313.0,260.7 312.1,259.0 315.9,210.1 345.9,188.8 368.2,189.1 375.8,246.8" fill="#0b6f6a"/>
+    <path transform="translate(345.3 232.6) rotate(81)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="448.0,206.7 448.0,254.6 384.5,255.6 375.8,246.8 368.2,189.1 378.3,182.1" fill="#e78368"/>
+    <path transform="translate(401.6 225.2) rotate(130)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="47.7,320.0 0.0,320.0 0.0,249.4 51.4,254.1" fill="#cfe88a"/>
+    <path transform="translate(15.0 290.6) rotate(125)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="134.6,320.0 47.7,320.0 51.4,254.1 67.1,242.4 124.3,265.6 127.8,270.0" fill="#0b6f6a"/>
+    <path transform="translate(83.5 294.4) rotate(4)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="199.5,320.0 134.6,320.0 127.8,270.0 197.0,248.0 205.6,255.5" fill="#074b49"/>
+    <path transform="translate(177.0 281.7) rotate(119)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="261.8,320.0 199.5,320.0 205.6,255.5 243.5,255.1" fill="#074b49"/>
+    <path transform="translate(228.8 286.5) rotate(39)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="314.3,320.0 261.8,320.0 243.5,255.1 254.3,245.5 312.1,259.0 313.0,260.7" fill="#074b49"/>
+    <path transform="translate(272.5 274.3) rotate(84)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+    <polygon points="367.4,320.0 314.3,320.0 313.0,260.7 375.8,246.8 384.5,255.6" fill="#cfe88a"/>
+    <path transform="translate(354.1 272.5) rotate(53)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#10272f" fill="none"/>
+    <polygon points="448.0,254.6 448.0,320.0 367.4,320.0 384.5,255.6" fill="#074b49"/>
+    <path transform="translate(402.5 285.4) rotate(113)" d="M-12 0H12M-8 -4l-4 4 4 4M8 -4l4 4-4 4" stroke="#fffdf8" fill="none"/>
+  </g>
+</svg>
