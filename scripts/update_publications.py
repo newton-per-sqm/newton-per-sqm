@@ -82,6 +82,26 @@ def abbreviate_venue(value: str) -> str:
     return value.split(",")[0][:50] or "Publication"
 
 
+def title_key(title: str) -> str:
+    return "".join(char for char in title.casefold() if char.isalnum())
+
+
+def preserve_doi_links(publications: list[dict[str, object]]) -> None:
+    """Keep curated DOI links when refreshing citation counts from Scholar."""
+    if not OUTPUT.exists():
+        return
+    snapshot = json.loads(OUTPUT.read_text(encoding="utf-8"))
+    links = {
+        title_key(item["title"]): item["url"]
+        for item in snapshot["publications"]
+        if item.get("url", "").startswith("https://doi.org/")
+    }
+    for item in publications:
+        key = title_key(str(item["title"]))
+        if key in links:
+            item["url"] = links[key]
+
+
 def main() -> None:
     request = Request(PROFILE_URL, headers={"User-Agent": "Mozilla/5.0 (compatible; personal-site-publication-refresh/1.0)"})
     with urlopen(request, timeout=30) as response:
@@ -89,6 +109,7 @@ def main() -> None:
         parser.feed(response.read().decode("utf-8"))
     if not parser.publications:
         raise RuntimeError("Google Scholar returned no publication rows; keeping the existing snapshot")
+    preserve_doi_links(parser.publications)
     parser.publications.sort(key=lambda item: (-int(item["citations"]), str(item["title"])))
     payload = {"source": PROFILE_URL, "updated_at": datetime.now(timezone.utc).isoformat(), "publications": parser.publications}
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
